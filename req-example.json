@@ -1,0 +1,535 @@
+[
+  {
+    "message": {
+      "accounting_start": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-11 09:12:57",
+          "session_time": "0",
+          "download": "0",
+          "upload": "0",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "74-C1-7D-8A-C1-27",
+          "location_id": "7029"
+        }
+      ],
+      "accounting_update": [],
+      "accounting_stop": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-11 09:12:57",
+          "session_time": "0",
+          "download": "0",
+          "upload": "0",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "74-C1-7D-8A-C1-27",
+          "location_id": "7029",
+          "stop_time": "2021-02-11 09:14:59",
+          "terminate_cause": "RogueSession-Logout"
+        }
+      ]
+    },
+    "level": "silly",
+    "timestamp": "2021-02-11 19:45:02 PM"
+  },
+  {
+    "message": {
+      "accounting_start": [],
+      "accounting_update": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-11 09:12:57",
+          "session_time": "301",
+          "download": "135205",
+          "upload": "50804",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "74-C1-7D-8A-C1-27",
+          "location_id": "7029"
+        }
+      ],
+      "accounting_stop": []
+    },
+    "level": "silly",
+    "timestamp": "2021-02-11 19:48:02 PM"
+  },
+  {
+    "message": {
+      "accounting_start": [],
+      "accounting_update": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-11 09:12:57",
+          "session_time": "601",
+          "download": "141585",
+          "upload": "50804",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "74-C1-7D-8A-C1-27",
+          "location_id": "7029"
+        }
+      ],
+      "accounting_stop": []
+    },
+    "level": "silly",
+    "timestamp": "2021-02-11 19:53:01 PM"
+  },
+  {
+    "message": {
+      "accounting_start": [],
+      "accounting_update": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-11 09:12:57",
+          "session_time": "799",
+          "download": "141585",
+          "upload": "50804",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "74-C1-7D-8A-C1-27",
+          "location_id": "7029"
+        }
+      ],
+      "accounting_stop": []
+    },
+    "level": "silly",
+    "timestamp": "2021-02-11 19:57:02 PM"
+  },
+  {
+    "message": {
+      "accounting_start": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-11 09:33:22",
+          "session_time": "0",
+          "download": "0",
+          "upload": "0",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "74-C1-7D-8A-C1-27",
+          "location_id": "7029"
+        }
+      ],
+      "accounting_update": [],
+      "accounting_stop": []
+    },
+    "level": "silly",
+    "timestamp": "2021-02-11 20:04:01 PM"
+  },
+  {
+    "message": {
+      "accounting_start": [],
+      "accounting_update": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-11 09:33:22",
+          "session_time": "302",
+          "download": "4397749",
+          "upload": "466608",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "74-C1-7D-8A-C1-27",
+          "location_id": "7029"
+        }
+      ],
+      "accounting_stop": []
+    },
+    "level": "silly",
+    "timestamp": "2021-02-11 20:09:01 PM"
+  },
+  {
+    "message": {
+      "accounting_start": [],
+      "accounting_update": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-11 09:33:22",
+          "session_time": "602",
+          "download": "4485651",
+          "upload": "512903",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "74-C1-7D-8A-C1-27",
+          "location_id": "7029"
+        }
+      ],
+      "accounting_stop": []
+    },
+    "level": "silly",
+    "timestamp": "2021-02-11 20:14:01 PM"
+  },
+  {
+    "message": {
+      "accounting_start": [],
+      "accounting_update": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-11 09:33:22",
+          "session_time": "903",
+          "download": "27009904",
+          "upload": "1047237",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "74-C1-7D-8A-C1-27",
+          "location_id": "7029"
+        }
+      ],
+      "accounting_stop": []
+    },
+    "level": "silly",
+    "timestamp": "2021-02-11 20:19:01 PM"
+  },
+  {
+    "message": {
+      "accounting_start": [],
+      "accounting_update": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-11 09:33:22",
+          "session_time": "1133",
+          "download": "33019992",
+          "upload": "1242107",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "74-C1-7D-8A-C1-27",
+          "location_id": "7029"
+        }
+      ],
+      "accounting_stop": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-11 09:33:22",
+          "session_time": "903",
+          "download": "27009904",
+          "upload": "1047237",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "74-C1-7D-8A-C1-27",
+          "location_id": "7029",
+          "stop_time": "2021-02-11 09:52:15",
+          "terminate_cause": "RogueSession-Logout"
+        }
+      ]
+    },
+    "level": "silly",
+    "timestamp": "2021-02-11 20:23:01 PM"
+  },
+  {
+    "message": {
+      "accounting_start": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-12 03:04:34",
+          "session_time": "0",
+          "download": "0",
+          "upload": "0",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "74-C1-7D-8A-C1-27",
+          "location_id": "7029"
+        },
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-12 03:05:30",
+          "session_time": "0",
+          "download": "0",
+          "upload": "0",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "34-08-BC-CB-40-31",
+          "location_id": "7029"
+        }
+      ],
+      "accounting_update": [],
+      "accounting_stop": []
+    },
+    "level": "silly",
+    "timestamp": "2021-02-12 13:36:02 PM"
+  },
+  {
+    "message": {
+      "accounting_start": [],
+      "accounting_update": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-12 03:04:34",
+          "session_time": "302",
+          "download": "3324273",
+          "upload": "310720",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "74-C1-7D-8A-C1-27",
+          "location_id": "7029"
+        }
+      ],
+      "accounting_stop": []
+    },
+    "level": "silly",
+    "timestamp": "2021-02-12 13:40:02 PM"
+  },
+  {
+    "message": {
+      "accounting_start": [],
+      "accounting_update": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-12 03:05:30",
+          "session_time": "300",
+          "download": "12010",
+          "upload": "11386",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "34-08-BC-CB-40-31",
+          "location_id": "7029"
+        }
+      ],
+      "accounting_stop": []
+    },
+    "level": "silly",
+    "timestamp": "2021-02-12 13:42:02 PM"
+  },
+  {
+    "message": {
+      "accounting_start": [],
+      "accounting_update": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-12 03:04:34",
+          "session_time": "602",
+          "download": "3535498",
+          "upload": "425161",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "74-C1-7D-8A-C1-27",
+          "location_id": "7029"
+        }
+      ],
+      "accounting_stop": []
+    },
+    "level": "silly",
+    "timestamp": "2021-02-12 13:45:01 PM"
+  },
+  {
+    "message": {
+      "accounting_start": [],
+      "accounting_update": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-12 03:05:30",
+          "session_time": "600",
+          "download": "53143",
+          "upload": "32112",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "34-08-BC-CB-40-31",
+          "location_id": "7029"
+        }
+      ],
+      "accounting_stop": []
+    },
+    "level": "silly",
+    "timestamp": "2021-02-12 13:46:02 PM"
+  },
+  {
+    "message": {
+      "accounting_start": [],
+      "accounting_update": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-12 03:04:34",
+          "session_time": "904",
+          "download": "3607967",
+          "upload": "465003",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "74-C1-7D-8A-C1-27",
+          "location_id": "7029"
+        }
+      ],
+      "accounting_stop": []
+    },
+    "level": "silly",
+    "timestamp": "2021-02-12 13:50:02 PM"
+  },
+  {
+    "message": {
+      "accounting_start": [],
+      "accounting_update": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-12 03:05:30",
+          "session_time": "902",
+          "download": "74074",
+          "upload": "47917",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "34-08-BC-CB-40-31",
+          "location_id": "7029"
+        }
+      ],
+      "accounting_stop": []
+    },
+    "level": "silly",
+    "timestamp": "2021-02-12 13:52:01 PM"
+  },
+  {
+    "message": {
+      "accounting_start": [],
+      "accounting_update": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-12 03:04:34",
+          "session_time": "1205",
+          "download": "3615514",
+          "upload": "465003",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "74-C1-7D-8A-C1-27",
+          "location_id": "7029"
+        }
+      ],
+      "accounting_stop": []
+    },
+    "level": "silly",
+    "timestamp": "2021-02-12 13:55:01 PM"
+  },
+  {
+    "message": {
+      "accounting_start": [],
+      "accounting_update": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-12 03:05:30",
+          "session_time": "1203",
+          "download": "75671",
+          "upload": "52931",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "34-08-BC-CB-40-31",
+          "location_id": "7029"
+        }
+      ],
+      "accounting_stop": []
+    },
+    "level": "silly",
+    "timestamp": "2021-02-12 13:56:01 PM"
+  },
+  {
+    "message": {
+      "accounting_start": [],
+      "accounting_update": [],
+      "accounting_stop": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-12 03:04:34",
+          "session_time": "1487",
+          "download": "3615514",
+          "upload": "465003",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "74-C1-7D-8A-C1-27",
+          "location_id": "7029",
+          "stop_time": "2021-02-12 03:29:21",
+          "terminate_cause": "Lost-Carrier"
+        }
+      ]
+    },
+    "level": "silly",
+    "timestamp": "2021-02-12 14:00:01 PM"
+  },
+  {
+    "message": {
+      "accounting_start": [],
+      "accounting_update": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-12 03:05:30",
+          "session_time": "1503",
+          "download": "75671",
+          "upload": "52931",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "34-08-BC-CB-40-31",
+          "location_id": "7029"
+        }
+      ],
+      "accounting_stop": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-12 03:05:30",
+          "session_time": "1565",
+          "download": "75671",
+          "upload": "52931",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "34-08-BC-CB-40-31",
+          "location_id": "7029",
+          "stop_time": "2021-02-12 03:31:35",
+          "terminate_cause": "Lost-Carrier"
+        }
+      ]
+    },
+    "level": "silly",
+    "timestamp": "2021-02-12 14:02:02 PM"
+  },
+  {
+    "message": {
+      "accounting_start": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-12 03:43:05",
+          "session_time": "0",
+          "download": "0",
+          "upload": "0",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "74-C1-7D-8A-C1-27",
+          "location_id": "7029"
+        }
+      ],
+      "accounting_update": [],
+      "accounting_stop": []
+    },
+    "level": "silly",
+    "timestamp": "2021-02-12 14:14:01 PM"
+  },
+  {
+    "message": {
+      "accounting_start": [],
+      "accounting_update": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-12 03:43:05",
+          "session_time": "302",
+          "download": "1768",
+          "upload": "0",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "74-C1-7D-8A-C1-27",
+          "location_id": "7029"
+        }
+      ],
+      "accounting_stop": []
+    },
+    "level": "silly",
+    "timestamp": "2021-02-12 14:19:01 PM"
+  },
+  {
+    "message": {
+      "accounting_start": [],
+      "accounting_update": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-12 03:43:05",
+          "session_time": "603",
+          "download": "1768",
+          "upload": "0",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "74-C1-7D-8A-C1-27",
+          "location_id": "7029"
+        }
+      ],
+      "accounting_stop": []
+    },
+    "level": "silly",
+    "timestamp": "2021-02-12 14:24:01 PM"
+  },
+  {
+    "message": {
+      "accounting_start": [],
+      "accounting_update": [],
+      "accounting_stop": [
+        {
+          "username": "XU00000141@xifi",
+          "start_time": "2021-02-12 03:43:05",
+          "session_time": "661",
+          "download": "1768",
+          "upload": "0",
+          "called_station": "00-90-4C-0E-51-23",
+          "calling_station": "74-C1-7D-8A-C1-27",
+          "location_id": "7029",
+          "stop_time": "2021-02-12 03:54:07",
+          "terminate_cause": "Lost-Carrier"
+        }
+      ]
+    },
+    "level": "silly",
+    "timestamp": "2021-02-12 14:25:02 PM"
+  }
+]

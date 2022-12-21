@@ -1,0 +1,30 @@
+{
+  "message": {
+    "accounting_start": [
+      {
+        "username": "XU00001426@xifi",
+        "start_time": "2021-02-24 08:38:31",
+        "session_time": "123",
+        "download": "12121212",
+        "upload": "12122",
+        "called_station": "00-90-4C-11-20-01",
+        "calling_station": "B4-C4-FC-CE-95-1B",
+        "location_id": "7029"
+      },
+      {
+        "username": "XU00000369@xifi",
+        "start_time": "2021-02-24 08:38:56",
+        "session_time": "0",
+        "download": "0",
+        "upload": "0",
+        "called_station": "00-90-4C-11-20-01",
+        "calling_station": "4A-6A-41-1B-D6-1C",
+        "location_id": "7029"
+      }
+    ],
+    "accounting_update": [],
+    "accounting_stop": []
+  },
+  "level": "silly",
+  "timestamp": "2021-02-24 19:11:01 PM"
+}

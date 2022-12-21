@@ -1,0 +1,18 @@
+{
+    "connections": [
+        {
+            "name": "",
+            "host": "",
+            "username": "",
+            "password": "",
+            "database": ""
+        },
+        {
+            "name": "",
+            "host": "",
+            "username": "",
+            "password": "",
+            "database": ""
+        }
+    ]
+}

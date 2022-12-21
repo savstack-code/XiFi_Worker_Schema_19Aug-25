@@ -1,0 +1,67 @@
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"><soap:Body><ns2:getUsageSummaryByOrgNoResponse xmlns:ns2="http://ws.unifyv4.com/"><UsageSummaryList><return><actName>9808266076</actName><actNo>204084</actNo><actid>9808266076</actid><bytesin>7499752</bytesin><bytesout>19208097</bytesout><internalid>9808266076</internalid><nasNo>0</nasNo><pkgDescription>FOC</pkgDescription><sesNo>0</sesNo><total>26707849</total></return></UsageSummaryList></ns2:getUsageSummaryByOrgNoResponse></soap:Body></soap:Envelope>
+
+
+8700123041 Rakesh Labra
+
+9717646002 Aniket
+9808266076 Tuhar
+
+
+
+
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+    <soap:Body>
+        <ns2:getSessionHistoryByOrgNoResponse xmlns:ns2="http://ws.unifyv4.com/">
+            <SessionHistoryList>
+                <return>
+                    <actName>9808266076</actName>
+                    <actNo>204084</actNo>
+                    <actid>9808266076</actid>
+                    <bytesin>2360820</bytesin>
+                    <bytesout>12000832</bytesout>
+                    <closeReason>NAS-Request</closeReason>
+                    <duration>01:07:21:55.00</duration>
+                    <ipaddr>100.77.237.235</ipaddr>
+                    <macaddr>f6:c4:61:b2:79:73</macaddr>
+                    <nasNo>10</nasNo>
+                    <sesNo>1254893</sesNo>
+                    <startDt>2021-04-06 11:30:35.00</startDt>
+                    <state>C</state>
+                    <total>14361652</total>
+                </return>
+                <return>
+                    <actName>9808266076</actName>
+                    <actNo>204084</actNo>
+                    <actid>9808266076</actid>
+                    <bytesin>682754</bytesin>
+                    <bytesout>3513860</bytesout>
+                    <closeReason>NAS-Request</closeReason>
+                    <duration>01:05:35:33.00</duration>
+                    <ipaddr>100.77.238.152</ipaddr>
+                    <macaddr>f6:c4:61:b2:79:73</macaddr>
+                    <nasNo>10</nasNo>
+                    <sesNo>1255068</sesNo>
+                    <startDt>2021-04-06 13:40:46.00</startDt>
+                    <state>C</state>
+                    <total>4196614</total>
+                </return>
+                <return>
+                    <actName>9808266076</actName>
+                    <actNo>204084</actNo>
+                    <actid>9808266076</actid>
+                    <bytesin>4456178</bytesin>
+                    <bytesout>3693405</bytesout>
+                    <closeReason>Idle-Timeout</closeReason>
+                    <duration>01:06:02:29.00</duration>
+                    <ipaddr>100.77.238.161</ipaddr>
+                    <macaddr>f6:c4:61:b2:79:73</macaddr>
+                    <nasNo>4</nasNo>
+                    <sesNo>1255077</sesNo>
+                    <startDt>2021-04-06 13:48:17.00</startDt>
+                    <state>C</state>
+                    <total>8149583</total>
+                </return>
+            </SessionHistoryList>
+        </ns2:getSessionHistoryByOrgNoResponse>
+    </soap:Body>
+</soap:Envelope>
